@@ -1,5 +1,6 @@
-# Welcome to the rss-news-manager wiki!!
+# Welcome to the rss-news-manager wiki!
 
-[rss](https://suporte.fabricadeaplicativos.com.br/hc/pt/article_attachments/203022559/rss.png)
+![](https://suporte.fabricadeaplicativos.com.br/hc/pt/article_attachments/203022559/rss.png)
 
 
+Consulte nosso [guia de instalação](https://github.com/silasiebert/rss-news-manager/wiki/Installation-Guide).
